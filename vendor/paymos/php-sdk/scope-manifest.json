@@ -1,0 +1,457 @@
+{
+    "schema": 1,
+    "package": "paymos/php-sdk",
+    "version": "1.11.0",
+    "tag": "v1.11.0",
+    "source_commit": "development",
+    "source_manifest_sha256": "e1670262848b239c60fd5103fcd8dbffa5ff2c8640b25e45e22adf0445fe4069",
+    "source_tree_sha256": "3462b01d367b299f735dbdaf64117440065a5e0f431b68ad1cb3b2288ae640db",
+    "namespace": "PaymosLearnPressVendor\\Paymos",
+    "sha256": "2bee8aef6705bf2b9dcdcf0cc1ba095cba021b89c0e2550865cf7ccdd2532ae5",
+    "files": [
+        {
+            "path": "LICENSE",
+            "source_sha256": "615ca5c5b0b1cb4b1f1c21d0a19570042d456e141e6c5776b68d31c4fe2a6d7a",
+            "sha256": "615ca5c5b0b1cb4b1f1c21d0a19570042d456e141e6c5776b68d31c4fe2a6d7a",
+            "size": 1068
+        },
+        {
+            "path": "src/Client.php",
+            "source_sha256": "e0fffa2908e3385f0ce4124bed2fd3da5572726d9e4c20127a0ee3dcecdac476",
+            "sha256": "039a4bda20fa304d81af24483da9e189ad9921e6af4620ca626c380e4488eead",
+            "size": 2235
+        },
+        {
+            "path": "src/ClientConfig.php",
+            "source_sha256": "82a6ef278d1d73b59938467f0fc329f6c8e4d6a9822fe4fa15297c952701b1da",
+            "sha256": "b9d597afb991f93a9abca7d16083bf7976d7386650e4d1a6685252ebd848a45b",
+            "size": 2453
+        },
+        {
+            "path": "src/Connect/DeviceConnectClient.php",
+            "source_sha256": "e7928d638966ce5d108948b7932a7132ffd5c203397f5cfd675bd7b44550c10e",
+            "sha256": "6355ae3b9aabed2959fb637457bbd8b26c21a581182303d6d01d82201755b777",
+            "size": 8619
+        },
+        {
+            "path": "src/Exception/ApiException.php",
+            "source_sha256": "ca6877ab6511875b17cb05ac49f973068238b2e402f9dc4b88f06a9a71f213d7",
+            "sha256": "25ffc064ab911f13af6a286d62644a84dc3ed0281688c2923cbe38ab3a69c843",
+            "size": 8644
+        },
+        {
+            "path": "src/Exception/AuthException.php",
+            "source_sha256": "691e36c1bf58c69cce91e192097400f2f4b73eb6dea3c71e7fedd588da70e77e",
+            "sha256": "45b111673291b689078fe1fde617fe4224262074e86be281ec161f530ce88483",
+            "size": 320
+        },
+        {
+            "path": "src/Exception/ConflictException.php",
+            "source_sha256": "03a04c1573a373fc3164b11c63ef959599b26dea52550a6daad65e135f2d10bd",
+            "sha256": "fc1ade3bc0960e81722fbf33c25222b22c7c4effac80fb5d36f4300d2e53f9ea",
+            "size": 292
+        },
+        {
+            "path": "src/Exception/DuplicateEventException.php",
+            "source_sha256": "f35245bfefa7d0b8195b3e4efaafcb3bccc6291abcdf568445db49efc1c12164",
+            "sha256": "71800f1647f344c7a84f9236d65351412bff663590444a60bf860c74219ac41d",
+            "size": 151
+        },
+        {
+            "path": "src/Exception/EventInProgressException.php",
+            "source_sha256": "5278a18d451a295fa3653f07aa27a8435934e2be983167ec3904878d453caeb8",
+            "sha256": "36ad84d001829489e3ccac08645f552dc4dcf1fb51ad84ff7a4a217095dd2ee9",
+            "size": 591
+        },
+        {
+            "path": "src/Exception/GoneException.php",
+            "source_sha256": "8c694fb2120fc23f544f987149d996449ca52421fca4c81dc4ededb5f47ae70b",
+            "sha256": "8ab8312a4d804a696bbdeace112c6d62312504610024ef9225dbf43de92b1e43",
+            "size": 323
+        },
+        {
+            "path": "src/Exception/NotFoundException.php",
+            "source_sha256": "3391727d6d0924c774b865690ba6ad7d3d46257fc34a16ab0f395a846c21c9b5",
+            "sha256": "c22f7c3f851accde1f5d5a88822ed064d1dd4ea0b9c5cc5312f6216de8ad931c",
+            "size": 241
+        },
+        {
+            "path": "src/Exception/PermissionException.php",
+            "source_sha256": "0c5f130f8e3ffafd3f73612b2760d988b56cb0f615c1c0d1bf89e745af971bf8",
+            "sha256": "2e0407021bc30229a651a0f2118e58bcf9901fc564c8375be393900056085fd3",
+            "size": 741
+        },
+        {
+            "path": "src/Exception/RateLimitException.php",
+            "source_sha256": "1cb6191d8262d662bc0ea22629aeb078312a40bfdfb691f1f7f52a14f3d2d69e",
+            "sha256": "b0bd68f0cb5adc31a17bbc07d4da3ce86d048af9f91e0f2cdd708452ac006950",
+            "size": 1833
+        },
+        {
+            "path": "src/Exception/ServerException.php",
+            "source_sha256": "1f865de322166f770556bb871227712646e8ece42a2f00d3e222bea08e8e736c",
+            "sha256": "77949d500433e76e7cf2cbf7935e61028eb133ff1c901fb71170609b48db40c7",
+            "size": 221
+        },
+        {
+            "path": "src/Exception/SignatureMismatchException.php",
+            "source_sha256": "2c7986c88609c8fd1ad417e3d4a8504766591314e5b987efda20e7da39e94d57",
+            "sha256": "b3dd49eb01ec93d12537d9948667935ec90e209458f7ebac6670a20631ccdca0",
+            "size": 154
+        },
+        {
+            "path": "src/Exception/TimestampSkewException.php",
+            "source_sha256": "797ec673c82e58ae8b855ed13613323e33d01cef6fc6bf451f38fa3dc3c52590",
+            "sha256": "b0ac7647fad96a2c1e2b97374e9415de115debb679332a7c1a8ce89238f4e4e3",
+            "size": 150
+        },
+        {
+            "path": "src/Exception/UnavailableException.php",
+            "source_sha256": "3ed505cef952175708d0cb41650b0589c7ad16164f0d434b300a9229304062b0",
+            "sha256": "1a3b5ad81e13449767b34c127336a704ea1b06fc6b228a886de4999df81ecd30",
+            "size": 595
+        },
+        {
+            "path": "src/Exception/ValidationException.php",
+            "source_sha256": "8dbf09ed522f0017ccae330ec22ca613eecb38233eb3670a4ed13025c3c2b4b2",
+            "sha256": "1a541616cd030058334bce4a836b5d807f40ed4b0a5584be31b40a747f113e84",
+            "size": 369
+        },
+        {
+            "path": "src/Http/CurlTransport.php",
+            "source_sha256": "470b17b0170a7ba6c91ab8697d1de2be08057186b2eeca0b246c199e1721add5",
+            "sha256": "f1c3fb53e072adc70c8f34872e2c26fa3f5f44b658560451919eb6dbec25c198",
+            "size": 3692
+        },
+        {
+            "path": "src/Http/HttpResponse.php",
+            "source_sha256": "ebc7a69a4f9a22e5587819db087a6e3eb643159fba44093916bcb4aec0c0db0f",
+            "sha256": "1eb2d5f706dcee1b2430303fafd89b148fe53aa27e71b805b7163bca77c7a3d6",
+            "size": 682
+        },
+        {
+            "path": "src/Http/MockTransport.php",
+            "source_sha256": "49f88742a2292840d27b688d09849942fb86d392db011694d2bf30f490d7b590",
+            "sha256": "fbb82efc6cf7cd98edb72371cf1e5f16f0088c3a56ad4b56bfc6216c57033fa1",
+            "size": 1096
+        },
+        {
+            "path": "src/Http/RequestDeadline.php",
+            "source_sha256": "7a63d225cf023c5aa52b75747631cdf6c7a275174d5f1a0bb148ffef01450056",
+            "sha256": "451271aeb7a459ba90c41e6ea864993fafc5888c7e54324c3edcdf392cf9a1dd",
+            "size": 4029
+        },
+        {
+            "path": "src/Http/RequestSigner.php",
+            "source_sha256": "7ae9ccdc7dac0e8724a777a3f764662228ab34fbe71ed90b7f1e5891c39684e9",
+            "sha256": "6498fd411c281094e84da6656bb7c32fbe3f8ce61bb412730b9ceba73f1c65e7",
+            "size": 975
+        },
+        {
+            "path": "src/Http/RetryingTransport.php",
+            "source_sha256": "3330144ee82f6f7bb1beed9025d9a8abf49f19d3669feb78c1bd86946158c2fc",
+            "sha256": "93af2f9f41f9fd5d72affc166e3cb1de0c9e238a890a8a5744a1ea3238c5c14f",
+            "size": 4839
+        },
+        {
+            "path": "src/Http/RetryPolicy.php",
+            "source_sha256": "e645c2936fa1ece562cd8168b6cc5121fccb2da78f552436eb526858d8f226c0",
+            "sha256": "78f7aad588eba0736acb8adc0ef5f8f0f0acd9aa1f4156946f7abaf563894335",
+            "size": 3233
+        },
+        {
+            "path": "src/Http/TransportInterface.php",
+            "source_sha256": "9566b8e36a6703cd0315bf53b8a1b4d9c5d9b71fd4f108230d55f408e19d6dff",
+            "sha256": "673fdcedc48d3e4e875989182a14acd69614f60df25cff124c279dffaa03b107",
+            "size": 375
+        },
+        {
+            "path": "src/Http/WordPressTransport.php",
+            "source_sha256": "daf74086dec940bfb1433e1a4d8cbe5d215995c8bcf0c17ee628d76f7aa41f4c",
+            "sha256": "0c616355e80ac6601542ce857904a88b629737944a2844b0b1b7ae55c93ea3b2",
+            "size": 2064
+        },
+        {
+            "path": "src/IdempotencyKey.php",
+            "source_sha256": "962f62bbed74d051d21634ae424cfc09f9697f1ebac127b8666a9429144eff44",
+            "sha256": "ee7e99a6e2dc409ed1893bf42d3ebd466cd1b4396c4e6b3273aa470fe416e27d",
+            "size": 834
+        },
+        {
+            "path": "src/Plugin/AesGcmEnvelope.php",
+            "source_sha256": "55c95e50aba69d4e89fe58531ba2006a5f35079fa0ce85fc65859f02b2353828",
+            "sha256": "6cc22a4f8dee8a808d742a729ec463e3ffbd62f299da46b74195a7d69fd9ee9a",
+            "size": 3789
+        },
+        {
+            "path": "src/Plugin/AmountGuard.php",
+            "source_sha256": "3092ff40c34b4e0706c093acadd573547d3a68226faa9ba2f83da820193a0bd1",
+            "sha256": "8238d30ca564185bac55d82bc0f2bdc4bb907dd417408f9bc69d8be69853af3f",
+            "size": 3548
+        },
+        {
+            "path": "src/Plugin/CredentialSet.php",
+            "source_sha256": "20758a83a44ad9c642dbc321def2658969bac1d45bf247d17c6cac422fa38368",
+            "sha256": "bb31eb0aa01ab5d127a6e503002fd97d76abb698a63f6dbb9d5b2657a10996a7",
+            "size": 5663
+        },
+        {
+            "path": "src/Plugin/EffectClaim.php",
+            "source_sha256": "aa34df9f26c40bac2bde57f90fa2e6709de34c322fc524e5664ab99ca81da428",
+            "sha256": "0f3d7a2747d9234ff537d70ea5b487a1f8fdb4d92ec324544515c1e3729e2708",
+            "size": 567
+        },
+        {
+            "path": "src/Plugin/ExternalRefundObservation.php",
+            "source_sha256": "d78ea91aafd2ad3331c13b5de8f7b83bc469e2419686ddee96e7b05756d4b5ea",
+            "sha256": "067ab33b830584d2ad4ffc91dd772daeaccbcd7af345642cf9614d4a85696a78",
+            "size": 2668
+        },
+        {
+            "path": "src/Plugin/InvoicePresentation.php",
+            "source_sha256": "3539f5a5d2141699e7d8f4675dfaaaa3c25e055d5130f27af01bcd2f9a4eb92d",
+            "sha256": "24429de0d747031657ba3ea4f68585692ee8d8e178aafec90c3ee27df0910fa8",
+            "size": 8940
+        },
+        {
+            "path": "src/Plugin/InvoiceReconciler.php",
+            "source_sha256": "7f738a48f318736315f51454dfa58904c0aa144bce1fe07b994e5a0a8a5c2542",
+            "sha256": "eb9314b26283c66ee930f78b1363de8abf0066cdacab2ee9eaf4e3c3a7287485",
+            "size": 1320
+        },
+        {
+            "path": "src/Plugin/InvoiceReconciliationResult.php",
+            "source_sha256": "49cacfbc2235e0124b13b14e7dd4e2720feea3323f93af1cd875860a4a2a698a",
+            "sha256": "a49f1794c9728052ba96921b48a4ce1c746a98388d2acfa7bb5eb0d246ce2cd6",
+            "size": 989
+        },
+        {
+            "path": "src/Plugin/InvoiceRenewal.php",
+            "source_sha256": "27d5d8b52860e05a2088b0e34f907739faf63d45984657328380d02e93c4a14e",
+            "sha256": "56f3dbc3ab180a2b5a929cafeaf7777bffd274b93db34d22ce3c4931b0753cf2",
+            "size": 3979
+        },
+        {
+            "path": "src/Plugin/InvoiceReplacement.php",
+            "source_sha256": "6d43554d2f2e77ea3587413d46d7a5d534c067f64cc22e9f8cbe74f8de2f41e9",
+            "sha256": "b4ca77251663dea2fa28cdd6a15dd6988fc323b433aa445acf1ed25485990253",
+            "size": 6802
+        },
+        {
+            "path": "src/Plugin/InvoiceReplacementBlockedException.php",
+            "source_sha256": "c873a7d80eafb910e80dcb3f31fc5687b4eab74d76345d9d9dbe696852e98686",
+            "sha256": "4b1128565767e7ee7e566308e23f428065f507ef654bebe4282fc74f7ac0d341",
+            "size": 977
+        },
+        {
+            "path": "src/Plugin/InvoiceReplacementResult.php",
+            "source_sha256": "d58bdbc46b9524b451daf25876962984c4fd7d892b6c921c12c9815c4db6c51d",
+            "sha256": "9d213988550d9ba9a51e24498689465face88d78c7ea98870b7fd0bb16396e38",
+            "size": 5674
+        },
+        {
+            "path": "src/Plugin/InvoiceReverseVerifier.php",
+            "source_sha256": "8cbf75926532617f1841c2837fbc8f0c358026ad6d6254b262130f4cfeb536ec",
+            "sha256": "67c60734ecf22ad146a184a1ff318de5b9df61fe1aa64d170c043c5f835dbe5d",
+            "size": 6688
+        },
+        {
+            "path": "src/Plugin/InvoiceVerificationResult.php",
+            "source_sha256": "7e20bdd82e837dc27d56cc65a122348d4bce60c78e0999aab4d348f730004014",
+            "sha256": "288b860970076642196ea59810aea3ca0f94030d800f9e03fa18d000d93c0fb7",
+            "size": 811
+        },
+        {
+            "path": "src/Plugin/NativeProjectionResult.php",
+            "source_sha256": "a97a0f2a1085339dc477830b7f18703e92aa21909942b87f3b78295422a7aa0b",
+            "sha256": "f416f7005bda0add72fc82f6314cb113ac01fc535ee99c21cc70e02053b21c68",
+            "size": 2739
+        },
+        {
+            "path": "src/Plugin/NativeRefundProjectorInterface.php",
+            "source_sha256": "97d8775ad630b488257a0d10d4e6b3ccd17d5bc62b9dd2a24b98bb65a657fcdc",
+            "sha256": "318e7d5d9a144709a8c01ed8a4e04a83e79020fd475f6e6addccd02593765d5c",
+            "size": 1695
+        },
+        {
+            "path": "src/Plugin/RefundCandidateStoreInterface.php",
+            "source_sha256": "583f8af45fdf20cab68cded39fa2bec3f40543600260cb904f934dd4c65c437d",
+            "sha256": "b6371e34cc92379b16dfb9f8b4a79fbbae3db80aae98d2869fde1faf5d614d29",
+            "size": 496
+        },
+        {
+            "path": "src/Plugin/RefundCoordinator.php",
+            "source_sha256": "9a1764911d8f4325998c2e3b8e2ca0fa22385dbf72da10e6f7d5960ae7ae28f1",
+            "sha256": "3160c382ef115fd7be93f01e2a5eebbb26b31a808a65eece0725a7d13600b3ea",
+            "size": 14065
+        },
+        {
+            "path": "src/Plugin/RefundCopy.php",
+            "source_sha256": "6c257ee761752dfd3ae023942aeb910b15b29e97b76af3cfb6eb98360ebd1974",
+            "sha256": "430f4c01a619e356382e2dcba2320a9e5336d0a306685be2ed26d5007a7c4022",
+            "size": 23140
+        },
+        {
+            "path": "src/Plugin/RefundDiscovery.php",
+            "source_sha256": "edcfd280a3afd42794d2abadc12f6400fb6b4267ba8d5ec6e5422cbe048200b0",
+            "sha256": "48b5ec27e9f87421a770f9e3022e32032bcb101cfb5d6ef903c7b7df511ecac7",
+            "size": 3037
+        },
+        {
+            "path": "src/Plugin/RefundIntent.php",
+            "source_sha256": "54a28d97363cd2ba21a9227ddff3bd48605c120ad4a56effc8b1c6b838ee4d1e",
+            "sha256": "7abf4dd200f187e9477b0de55b88dcc36760d6d08b9f46349f382e125352daaa",
+            "size": 5389
+        },
+        {
+            "path": "src/Plugin/RefundIntentPage.php",
+            "source_sha256": "88df43b214de9c69eccbf0084090164c18352281e91adacad9289593bd48f1b6",
+            "sha256": "5af28d4eb985064deb0348f1404568dccb6aea8e246d0cf122b2546d8ea06e66",
+            "size": 578
+        },
+        {
+            "path": "src/Plugin/RefundIntentStoreInterface.php",
+            "source_sha256": "efc61c2efc183cfa8478438ba587a7b7d8c79fbd0134506f42cd994c8f8bc736",
+            "sha256": "65249d2ffc191e0e2d18208cb90045e12404149c744230f491b5c544a0b4a77f",
+            "size": 2474
+        },
+        {
+            "path": "src/Plugin/RefundRecipientIdentity.php",
+            "source_sha256": "e85fb4741571d5f4cc1b402267ca673b96a1890ebcd40ed667b811610d73fab1",
+            "sha256": "67cf55070c16d99131ab6b46ff162e7909808d6c040ac8f1d5a22d876d5fe3c6",
+            "size": 3684
+        },
+        {
+            "path": "src/Plugin/RefundStates.php",
+            "source_sha256": "e316762c3d3faeb939d30f8c58bffe28021bcb1c3e01ccb7bc9f2fb06290aedd",
+            "sha256": "282ccab954223d0fd1cd42a41899a572790594d3d7c42818eb7d1d57dd7cc40e",
+            "size": 1813
+        },
+        {
+            "path": "src/Plugin/StatusMapper.php",
+            "source_sha256": "6da0631b029c1a9475ad28e62f74c8014deca5410555cde498b1039542e8c484",
+            "sha256": "b415696b3bd1ac6a6be7d46e97226729edf8ffc4f0b475265debdee748eb482e",
+            "size": 11140
+        },
+        {
+            "path": "src/Plugin/VerifiedRefund.php",
+            "source_sha256": "3dc3b63736e29079cec38f13383efbfc6c98a20ccc5f937019066182251e4c1e",
+            "sha256": "7f8fdca28c0aacd6dc009aeae49e851ae7eb76134d31694895d97234fcf6f2c3",
+            "size": 3705
+        },
+        {
+            "path": "src/Plugin/WordPressEncryptedOption.php",
+            "source_sha256": "6a28097ede8092f4f9e402d04425f00b60f68d2abc4362f034d44327f6e59ce5",
+            "sha256": "faf707191663a1b6e29f781b74323465a37a6de273ea84729ff03101a9aa1f35",
+            "size": 1791
+        },
+        {
+            "path": "src/Plugin/WordPressOrderLock.php",
+            "source_sha256": "f99ea1668256bb19815021461c8b9f201e746ec8049c4b99dc5c3c7c6e3c6a71",
+            "sha256": "fc637c91bee506632f758aa084a9af249e5ece3fe96b7d3a6a1dccda9f8ae1ad",
+            "size": 4056
+        },
+        {
+            "path": "src/Resources/Balances.php",
+            "source_sha256": "294b4499136a347081b889d919ab2c4f415025c5902d1dca152287c7be3d3a69",
+            "sha256": "ab3741c89d0d994b6cee6cc8d19df88a993314a88ff4f14065605da1c0e0cd0b",
+            "size": 308
+        },
+        {
+            "path": "src/Resources/BaseResource.php",
+            "source_sha256": "32bceb16ddf2c4bdf48251e260762b5b03116ca649b7c5fa16eedec4c8895dc6",
+            "sha256": "62a1e806a367063639bb30662c8828110c18d4d786768beea47b41d9dbc73597",
+            "size": 5583
+        },
+        {
+            "path": "src/Resources/Invoices.php",
+            "source_sha256": "a43b402b75c00cf4c0678f22df0886af4690fec20989abd7d06c835930d4c1e3",
+            "sha256": "a91eab7ff9986f86bc7b29cc4d4252c9d11c39971561e17b867b030ba13f18c9",
+            "size": 6795
+        },
+        {
+            "path": "src/Resources/PaymentChannelDeposits.php",
+            "source_sha256": "c0494ddaeaa22368aaca6e0d3728120c3e94726bb7ad12f7b174b38bf3dd04fa",
+            "sha256": "a20b79919b47962126290d1433dabfa074f3cc1d8b460f58bedf9377a01d89b0",
+            "size": 3209
+        },
+        {
+            "path": "src/Resources/PaymentChannels.php",
+            "source_sha256": "59d03fb30c9e2c5c010effc1f718197c4a4f4faa03f22f767d9de5a4f0feb08b",
+            "sha256": "1a66b475fe58c4be68f2ffe24a2e3c21f3a0995b00036e6a0fb32f87d0c31891",
+            "size": 7567
+        },
+        {
+            "path": "src/Resources/Refunds.php",
+            "source_sha256": "911c2767543f634e0e1811071dcf451ca6897c2222c7a625a6a273a12320b8c8",
+            "sha256": "87234d555eec909521cb9f8d59c3e81589a4662b902146cdb7ff8025d5b62548",
+            "size": 4165
+        },
+        {
+            "path": "src/Resources/System.php",
+            "source_sha256": "90ee4c7b9d4f2b6afa3099bee4ebe1cf4766f71dd16391f8f2b365f0a9042398",
+            "sha256": "b596c9b5454f6d8c8e5a1863c6cf21f314fd3dd23e06718ba29274113447e18f",
+            "size": 271
+        },
+        {
+            "path": "src/Resources/Withdrawals.php",
+            "source_sha256": "2b6e7e8d02bceeeac1259452012b016b2bf07fbff506d4e4355b6f701d97fb38",
+            "sha256": "d0b2bf4e6a5605ea78bc18ca07e5d74fcd6be6e64bce23e98a38dc9f2f0a3908",
+            "size": 3603
+        },
+        {
+            "path": "src/Version.php",
+            "source_sha256": "11ddc1ed127fee416e69f6c1b2f77fe98ea43bfbc9e85923ecd1068d029e364c",
+            "sha256": "f8fc38e883496c93e94042bfff92e67d46627f39933753df82c6089bf3f1200e",
+            "size": 136
+        },
+        {
+            "path": "src/Webhook/CommitAwareEventStoreInterface.php",
+            "source_sha256": "f576b28f2f422bf653a5007cb95ff25690d694b1fb56726e92a49eb45bf31072",
+            "sha256": "917824a2e63539b64dc2dc1f9c2743223c6f4db70472282d48e79d8c52b23313",
+            "size": 857
+        },
+        {
+            "path": "src/Webhook/EventStoreInterface.php",
+            "source_sha256": "a2e4fd16f959810cfbc14fa54772a571e49537ddae317bfc4b8657ab5f45146f",
+            "sha256": "392f74c2850b847a0e6dc878104a537720d30a7e687b840c3f0ac3df7835641a",
+            "size": 330
+        },
+        {
+            "path": "src/Webhook/InMemoryEventStore.php",
+            "source_sha256": "1f9bd9d6ee4db6421663bcc72d84b7b4a260074a2861eed423466e87684243a7",
+            "sha256": "6fb4298941072f6c6a4192e37966efbf1928dd58942454def5f6ba7cac377150",
+            "size": 1024
+        },
+        {
+            "path": "src/Webhook/MultiEnvironmentWebhookVerifier.php",
+            "source_sha256": "e94c334ae8914cbfd34d79415bb4cfb291e0ba698d201b63f5b09765ce8a6d17",
+            "sha256": "784fd0c50d9e940a1db0c1a1d77920c0e83621c40c3aabadefc32c42ff49ff66",
+            "size": 3628
+        },
+        {
+            "path": "src/Webhook/VerifiedWebhookEvent.php",
+            "source_sha256": "e684ad642bf6169b876ef4c6523fcfa36f5386dc3c2009613a949871d278fbb7",
+            "sha256": "522fb4e5bdcc06014f858dc27c43b7b7096b2868e428f756bdc11889b64179e0",
+            "size": 723
+        },
+        {
+            "path": "src/Webhook/WebhookEvent.php",
+            "source_sha256": "08828cb97b5ed192acb8cdf82cc55d2127df0834b0d6dda1234257a148b16b8e",
+            "sha256": "2eea099c3c49f9e380afa58739e27d413e1e534a3aca02af64db2169dc13505d",
+            "size": 3368
+        },
+        {
+            "path": "src/Webhook/WebhookEventProcessor.php",
+            "source_sha256": "ee38839465fbab255faa7d1acb37ea104bac90b91dbefdcfd6c23919d00aaee4",
+            "sha256": "034f97411d42d1883484342e5e7e366408dd9854fcc40d0cedfc4d289d6153c1",
+            "size": 2175
+        },
+        {
+            "path": "src/Webhook/WebhookVerifier.php",
+            "source_sha256": "2ed14d7a58ba4fab4e98617c8291a1b2599fce1612c5fdc2998bd1ea82a7a2dc",
+            "sha256": "eaa41b55ccb72532f299bfc0669194db338b669806d0892ca3b54d47c271c230",
+            "size": 5578
+        }
+    ]
+}
